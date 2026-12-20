@@ -1,0 +1,7 @@
+# Core data manipulation and numerical libraries (compatible with Python 3.13.5+)
+pandas>=2.2.0,<3.0.0
+numpy>=2.0.0,<3.0.0
+
+# Data visualization libraries
+matplotlib>=3.9.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
